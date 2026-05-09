@@ -1,0 +1,34 @@
+[TERMINAL]
+FILE=.\fonts\Handgb__.ttf
+NAME=handelgothicbold
+SIZE=10
+
+[MAINMENU]
+FILE=.\fonts\hilogi18.ttf
+NAME=HILOGINREG
+SIZE=9
+
+[CHAT]
+FILE=.\fonts\Handgb__.ttf
+NAME=handelgothicbold
+SIZE=14
+
+[RPOS]
+FILE=.\fonts\rpos.ttf
+NAME=Visitor TT1 -BRK-
+SIZE=10
+
+[RPOSBIG]
+FILE=.\fonts\rpos.ttf
+NAME=Visitor TT1 -BRK-
+SIZE=14
+
+[RPOSCHAT]
+FILE=.\fonts\Handgb__.ttf
+NAME=handelgothicbold
+SIZE=11
+
+[DAMAGE]
+FILE=.\fonts\damage.ttf
+NAME=BN Elements
+SIZE=20

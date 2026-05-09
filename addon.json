@@ -1,0 +1,18 @@
+{
+  "id": "neocron-rpos-scale",
+  "name": "Neocron RPOS UI Scaling (fonts + window positions)",
+  "version": "0.2.0",
+  "author": "Neocron Community",
+  "description": "Two-phase scaler for Neocron 2's RPOS / HUD on 1080p+ displays. Phase 2A ships a balanced font.ini (RPOS=1.5x for data text, RPOSBIG=1.2x for headers, CHAT=1.3x — chosen so larger text still fits the 2004-pixel-size UI frame artwork). Phase 2B ships a pre-compensated rpos.ini that pulls window positions toward the screen centre by the inverse of the matrix scale used by neocron-rpos-bitmap-scale (default 1.2x); after the in-engine scale, windows end up at their original on-screen positions but 1.2x larger. Default rpos.ini is generated for 1920x1080 + 1.2x scale; regenerate with tools/scale-rpos.py for other resolutions or scales. Phase 2C (bitmap UI element scaling) is implemented in the separate neocron-rpos-bitmap-scale addon.",
+  "category": "ui",
+  "tags": ["rpos", "hud", "ui", "scale", "font", "window-positions", "1080p", "legibility"],
+
+  "files": [
+    { "src": "ini/font.ini", "dst": "ini/font.ini" },
+    { "src": "ini/rpos.ini", "dst": "ini/rpos.ini" }
+  ],
+
+  "expects": ["neocronclient.exe", "ini/font.ini", "ini/rpos.ini"],
+  "conflicts": [],
+  "requires": []
+}
